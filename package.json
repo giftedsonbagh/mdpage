@@ -1,0 +1,31 @@
+{
+  "name": "mdpage",
+  "version": "0.1.0",
+  "description": "Turn a Markdown file into one clean HTML page. Zero dependencies.",
+  "type": "module",
+  "bin": {
+    "mdpage": "./bin/mdpage.js"
+  },
+  "main": "./src/convert.js",
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "demo": "node bin/mdpage.js examples/hello.md -o examples/hello.html",
+    "check": "node --check bin/mdpage.js && node --check src/convert.js && node --check src/template.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "markdown",
+    "html",
+    "static-site",
+    "cli",
+    "zero-dependencies"
+  ],
+  "license": "MIT"
+}
